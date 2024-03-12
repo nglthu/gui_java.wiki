@@ -7,3 +7,22 @@ Welcome to the gui_java wiki!
 Run javafx with docker
 
 https://aboullaite.me/javafx-docker/
+
+Original:
+{
+    "configurations": [
+        {
+           "type": "java",
+           "name": "Launch App",
+           "request": "launch",
+           "cwd": "${workspaceFolder}",
+           "console": "internalConsole",
+           "stopOnEntry": false,
+           "mainClass": "com.mycompany.app.App",
+           "args": "",
+           "projectName": "my-app"
+       }
+    
+        
+    ]
+}
