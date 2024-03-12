@@ -26,3 +26,8 @@ Original:
         
     ]
 }
+
+work space
+
+/workspaces/gui_java/src/main/javafx/pom.xml
+
