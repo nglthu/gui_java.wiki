@@ -35,3 +35,5 @@ output
 
 /usr/bin/env /usr/lib/jvm/msopenjdk-current/bin/java -XX:+ShowCodeDetailsInExceptionMessages -cp /home/vscode/.vscode-remote/data/User/workspaceStorage/-37ac8270-3/redhat.java/jdt_ws/jdt.ls-java-project/bin com.mycompany.app.App 
 
+https://hub.docker.com/_/microsoft-openjdk-jdk
+
